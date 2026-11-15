@@ -50,6 +50,8 @@
 
 - [SpicyChat AI](https://spicychat.ai/) - SpicyChat.ai is an AI chatbot tool that allows users to create and interact with a wide range of AI characters including NSFW conversations.
 
+- [Sammi](https://sammiai.app/) - Android app for fictional-character text and voice chat, character customization, and creative roleplay.
+
 
 
 ## Writing
