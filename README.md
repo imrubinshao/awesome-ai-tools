@@ -195,6 +195,7 @@ Microsoft Bing Image Creator is a tool powered by DALL·E, an artificial intelli
 - [Speechify](https://speechify.com/) - Speechify is a mobile, chrome extension and desktop app that reads text aloud using a computer generated text to speech voice.
 
 - [Adobe Podcast](https://podcast.adobe.com/) - AI-powered audio tools that elevate your voice. Create high-quality podcasts and voiceovers that sound professional with Adobe Podcast.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Coding
 
