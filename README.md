@@ -306,6 +306,8 @@ Microsoft Bing Image Creator is a tool powered by DALL·E, an artificial intelli
 
 ## LLM
 
+- [SealedIn](https://sealedin.ai/) - Privacy-focused AI router with no registration, uncensored models and abliterated routes; prepaid inference and free MCP model, pricing and documentation discovery.
+
 - [GPT-4](https://www.openai.com) -  Generative Pre-trained Transformer 4 (GPT-4) is a multimodal large language model created by OpenAI, and the fourth in its series of GPT foundation models.
 
 - [LLama](https://github.com/facebookresearch/llama) - LLaMA (Large Language Model Meta AI) is a family of autoregressive large language models (LLMs), released by Meta AI starting in February 2023.
