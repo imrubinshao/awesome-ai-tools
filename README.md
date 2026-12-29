@@ -145,6 +145,7 @@ Microsoft Bing Image Creator is a tool powered by DALL·E, an artificial intelli
 - [Runway](https://runwayml.com/) - Runway is an applied AI research company shaping the next era of art, entertainment and human creativity.
 
 - [Pika.art](https://pika.art/) - An idea-to-video platform that brings your creativity to motion.
+- [LobbyClip](https://www.lobbyclip.com/) - Creates duo clips from two photos of friends, couples or pets; video generation is paid, with separate free photo-layout PNG downloads.
 
 - [VEED.IO](https://www.veed.io/) - Free AI video editor with text to video, avatars, auto-subtitles, voice translations and more.
 
